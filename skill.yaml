@@ -1,0 +1,5 @@
+name: "tool-finder"
+title: "Tool Finder"
+description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, and remember what worked."
+category: "Work and knowledge"
+include_in_prompt: true
