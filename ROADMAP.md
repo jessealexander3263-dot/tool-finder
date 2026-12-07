@@ -1,0 +1,42 @@
+# tool-finder roadmap
+
+Where this skill goes next. Order: fix the pain first, then save more tokens, then automate. v1.1 is the priority — do not jump to v2 before memory is working.
+
+## v1.1 — Make memory actually work (first priority)
+
+- `MEMORY.md` is still empty, so the preferred-tools table has no data and the skill cannot get smarter yet.
+- After every project, log one entry: date, task, tool chosen, whether it worked, one line on why.
+- Add the rule: a tool that fails twice for the same task type gets deprecated for that type and a backup is tried instead.
+- Done when: after 5–10 real projects, the preferred table covers 10+ task types, so most tasks hit at step 0 without reading the index.
+
+## v1.2 — Auto-sync the index
+
+- The index is a 2026-12-07 snapshot. Every new tool added to the diagram (for example the recent Chinese models) makes it stale.
+- Sync rule: when a daily / weekly list run collects a new tool, update only that class in the index, and keep the index under 2,000 tokens.
+- Star counts are not re-checked daily — only when a count would change the choice.
+
+## v1.3 — Add a verification step
+
+- Routing today trusts a one-line description, which can pick the wrong tool.
+- Add one lightweight check: before settling on a candidate, look at its README / install method and confirm it still works and is not abandoned.
+- Log failures in memory. Mark classes with low success rates in the index.
+
+## v2.0 — From hand-written index to automatic retrieval
+
+- When the library grows to 500–1,000 cards, a hand-written index stops working. Switch to vector retrieval (RAG): search the task description, return the 3–5 most relevant cards, then pick with the current protocol.
+- Memory stays. RAG solves "can it be found", memory solves "did it work last time".
+
+## v2.1 — Share across agents
+
+- Today the skill only runs on Leo's side. Next, let WorkBuddy, Codex, Claude Code and other agents read the same index and the same memory, so tool choice is consistent instead of one agent picking A and another picking B.
+- Memory lives in the private leo-knowledge repo, shared with other AIs. JA writes it, other AIs read it.
+
+## v3.0 — Publish as a generic template
+
+- Replace Leo's diagram with a blank template: anyone fills in their own classes and favourite tools, and the routing protocol and memory rules work unchanged for any tool library.
+- Only then consider listing it in a skill marketplace / awesome list, with a demo video: same task, ~40,000 tokens without the skill, ~1,200 with it.
+
+## Status
+
+- Current version: v1.0 (published 2026-12-07).
+- Next up: v1.1 — fill memory from real projects.
