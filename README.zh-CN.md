@@ -1,6 +1,26 @@
 # tool-finder（工具查找器）
 
-用最少的 token，从一个庞大的工具库里找到合适的工具、Skill、模型或 Hugging Face 资源，并记住哪些好用。
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](SKILL.md)
+[![GitHub stars](https://img.shields.io/github/stars/jessealexander3263-dot/tool-finder?style=social)](https://github.com/jessealexander3263-dot/tool-finder)
+
+**别再为每次选工具花 3 万多 token 了。**
+
+tool-finder 用一张约 1,170 token 的精简索引，从一个庞大的工具库里给每个项目找到合适的工具、Skill、模型或 Hugging Face 资源，不用把整张图都读一遍。路由决策是一样的，**省约 95% 的 token**。它还记住哪些好用，越用越聪明。
+
+任何能读 `SKILL.md` 的 Agent 都能用：Claude Code、Cursor、Codex CLI、Gemini CLI、Pi 等。不用编译、没有依赖、不用 API key、不用服务器。
+
+| 路由一个项目 | 整图全读 | tool-finder |
+|---|---|---|
+| Token | 约 3–5 万 | 约 1,170 |
+| 记住哪些好用 | 没有 | 有（`MEMORY.md`） |
+| 安装 | — | 拷一个文件夹 |
+
+## 适合谁
+
+- **跑 coding agent 的开发者**——每个项目都选对工具，不烧上下文。
+- **工具库攒了 300+ 的人**——不用每次重读一整张清单。
+- **按 token 付费的人**——选一次工具的成本降到约 1,200 token。
 
 ## 解决什么问题
 

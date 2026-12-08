@@ -1,6 +1,26 @@
 # tool-finder
 
-Find the right tool, skill, model, or Hugging Face asset from a large collected library — with the least token cost possible — and remember what worked.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](SKILL.md)
+[![GitHub stars](https://img.shields.io/github/stars/jessealexander3263-dot/tool-finder?style=social)](https://github.com/jessealexander3263-dot/tool-finder)
+
+**Stop paying 30,000+ tokens every time your AI picks a tool.**
+
+tool-finder routes any project to the right skill, model, or Hugging Face asset from a large collected library — using a ~1,170-token index instead of reading the whole library. Same routing decision, **~95% fewer tokens**. It also remembers what worked, so it gets smarter with every project.
+
+Works with any agent that reads `SKILL.md` skills: Claude Code, Cursor, Codex CLI, Gemini CLI, Pi, and others. No build step, no dependencies, no API keys, no server.
+
+| Routing one project | Full library read | tool-finder |
+|---|---|---|
+| Tokens | ~30,000–50,000 | ~1,170 |
+| Remembers what worked | No | Yes (`MEMORY.md`) |
+| Setup | — | Copy one folder |
+
+## Who it's for
+
+- **Developers running coding agents** — the right tool picked for every project without burning context.
+- **Builders with a large collected tool library** — stop re-reading a 300+ item list on every project.
+- **Anyone paying per token for agent runs** — cut the cost of choosing a tool to about 1,200 tokens a project.
 
 ## The problem
 
