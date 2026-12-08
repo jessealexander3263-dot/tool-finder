@@ -6,6 +6,8 @@
 
 **Stop paying 30,000+ tokens every time your AI picks a tool.**
 
+Also available free on Agensi: [Tool Finder on Agensi](https://agensi.io/skills/tool-finder)
+
 tool-finder routes any project to the right skill, model, or Hugging Face asset from a large collected library — using a ~1,170-token index instead of reading the whole library. Same routing decision, **~95% fewer tokens**. It also remembers what worked, so it gets smarter with every project.
 
 Works with any agent that reads `SKILL.md` skills: Claude Code, Cursor, Codex CLI, Gemini CLI, Pi, and others. No build step, no dependencies, no API keys, no server.

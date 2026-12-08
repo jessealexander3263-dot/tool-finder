@@ -6,6 +6,8 @@
 
 **别再为每次选工具花 3 万多 token 了。**
 
+Agensi 上也可免费获取：[Tool Finder on Agensi](https://agensi.io/skills/tool-finder)
+
 tool-finder 用一张约 1,170 token 的精简索引，从一个庞大的工具库里给每个项目找到合适的工具、Skill、模型或 Hugging Face 资源，不用把整张图都读一遍。路由决策是一样的，**省约 95% 的 token**。它还记住哪些好用，越用越聪明。
 
 任何能读 `SKILL.md` 的 Agent 都能用：Claude Code、Cursor、Codex CLI、Gemini CLI、Pi 等。不用编译、没有依赖、不用 API key、不用服务器。
