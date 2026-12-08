@@ -58,7 +58,7 @@ Read the "Compact index" table in `SKILL.md` (about 1,170 tokens). Do not open t
 Match the task in two hops:
 
 1. **Task → class.** Read the "When to use" column. Pick the *one* class that fits best. If two classes fit, note both, but pick the better one first.
-2. **Class → 1–3 candidate tools.** From the "Top tools" column of that class, pick up to 3 candidates. Rank them by fit, not by star count. Stars are a popularity snapshot (2026-12-07), not a quality ranking.
+2. **Class → 1–3 candidate tools.** From the "Top tools" column of that class, pick up to 3 candidates. Rank them by fit, not by star count. Stars are a popularity snapshot (2026-12-07), not a quality ranking. Match bilingually: a Chinese task matches Chinese class names and English tool names and descriptions, and an English task matches them the same way. Score each candidate 0–3 on task fit; if MEMORY.md says it worked well for this task type, add 1 point. The highest score wins — write the score next to each candidate.
 
 Write the answer in this format:
 
@@ -66,7 +66,7 @@ Write the answer in this format:
 Task: <one line>
 Class: <class name>
 Candidates:
-1. <tool> — <what it does, one line> — <why it fits, one line>
+1. <tool> — <what it does, one line> — <why it fits, one line> — score: <0–4>
 2. <tool> — …
 3. <tool> — …
 ```
@@ -164,7 +164,7 @@ Keep it to one line per project plus one "why" line. If the log gets long, that 
 ### Example 1 — "Cut this livestream into short videos"
 
 1. **Memory first:** `MEMORY.md` preferred table has "long video → shorts → autoclip". Start with autoclip.
-2. **Index (if memory were empty):** task → class 三、视频制作 → candidates: autoclip, hyperframes, hypit. autoclip fits ("one link, long video to short video"), hyperframes is for generating motion video, hypit is Video-as-Code. Pick autoclip.
+2. **Index (if memory were empty):** task → class 三、视频制作 → candidates: autoclip — score: 3, hyperframes — score: 1, hypit — score: 1. autoclip fits ("one link, long video to short video"), hyperframes is for generating motion video, hypit is Video-as-Code. Pick autoclip.
 3. **Fetch?** No. The index settles it. Tokens used: ~1,200.
 4. **After:** append to `MEMORY.md`: date, task, autoclip, worked yes/no, why.
 
@@ -224,7 +224,7 @@ Saving vs a full read: roughly **90–97%**. The exact number depends on the cla
 ## 11. FAQ
 
 **Q: Why not just use RAG / embeddings over the diagram?**
-A: That also works, and for a very large library it is the right next step. But it needs an index server, embeddings, and maintenance. tool-finder is the zero-infrastructure version: a hand-kept table and a text file for memory. If your library grows past ~1,000 tools, graduate to RAG — and keep the memory file, which RAG does not replace.
+A: That also works, and for a very large library it is the right next step. But it needs an index server, embeddings, and maintenance. tool-finder is the zero-infrastructure version: a hand-kept table and a text file for memory. If your library grows past ~1,000 tools, graduate to RAG — and keep the memory file, which RAG does not replace. Vector retrieval is the v2.0 direction; the current scoring plus just-in-time loading already ranks candidates without any infrastructure.
 
 **Q: Can I use this with a different AI (not Muse)?**
 A: Yes. SKILL.md is plain Markdown with a protocol any instruction-following model can follow. The only Muse-specific part is the reference to the `aimo-xing-gui-hua-tu` artifact; replace that with wherever your diagram lives.

@@ -6,11 +6,13 @@ The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua
 
 ## Routing protocol
 
-- Step 1. Read only the compact index below. Match the task to one class, then to 1 to 3 candidate tools in that class. Do not open the diagram yet.
+- Step 1. Read only the compact index below. Match the task to one class, then to 1 to 3 candidate tools in that class. Do not open the diagram yet. Match bilingually: a Chinese task matches Chinese class names and English tool names and descriptions, and an English task matches them the same way. Score each candidate 0 to 3 on how well it fits the task; if MEMORY.md says it worked well for this task type, add 1 point. Take the highest score; write the score next to each candidate.
 
-- Step 2. Only if the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. Use `artifact.inspect` with a question naming that one class only. Never load the whole diagram. Never list all 354 cards.
+- Step 2. Only if the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. This is just-in-time loading: fetch detail for the winning class only, never the whole diagram. Use `artifact.inspect` with a question naming that one class only. Never list all 354 cards.
 
 - Step 3. If no class matches, say so in one line and ask the user what kind of tool is needed. Do not guess a tool. Do not invent a tool name, a star count, or a link.
+
+- Fast discovery here is inspired by skill-router (SKRT): ranked candidates, bilingual matching, just-in-time loading. But this skill needs no binary, vector index, or hook — the text index is the fast path. Vector retrieval is a v2.0 direction, not a current requirement.
 
 ## Token budget
 

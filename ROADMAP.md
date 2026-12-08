@@ -2,6 +2,11 @@
 
 Where this skill goes next. Order: fix the pain first, then save more tokens, then automate. v1.1 is the priority — do not jump to v2 before memory is working.
 
+## v1.0.1 — Fast discovery (done, 2026-12-08)
+
+- Ranked fast discovery integrated from skill-router (SKRT): candidates scored 0–3 on task fit (+1 from memory), bilingual Chinese/English matching, just-in-time loading of the winning class only.
+- Still zero-infrastructure: no binary, no vector index, no hook. Vector retrieval stays a v2.0 direction.
+
 ## v1.1 — Make memory actually work (first priority)
 
 - `MEMORY.md` is still empty, so the preferred-tools table has no data and the skill cannot get smarter yet.
@@ -38,5 +43,5 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 
 ## Status
 
-- Current version: v1.0 (published 2026-12-07).
+- Current version: v1.0.1 (fast discovery added 2026-12-08; published 2026-12-07 as v1.0).
 - Next up: v1.1 — fill memory from real projects.

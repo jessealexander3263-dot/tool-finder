@@ -15,6 +15,7 @@ Check this table first. A preferred tool wins over the index, unless Leo says ot
 | Date | Task | Tool chosen | Worked | Note |
 |---|---|---|---|---|
 | 2026-12-07 | Skill created | tool-finder | yes | Skill built from diagram `aimo-xing-gui-hua-tu` as of 2026-12-07. GitHub 77 cards in 14 classes, HF 35 items in 7 groups, Model column 12 groups. No project use yet. |
+| 2026-12-08 | Integrate skill-router fast discovery | tool-finder | yes | Ranked scoring, bilingual matching, and just-in-time loading added to the protocol. No binary, no vector index. Version bumped to v1.0.1. |
 
 ## Deprecated for a task type
 

@@ -60,13 +60,19 @@ Next time a similar task comes up, the skill checks `MEMORY.md` *before* the ind
 ## Routing protocol (summary)
 
 **Step 1 — Read only the compact index.**
-Match the task to one class, then to 1–3 candidate tools in that class. Do not open the diagram yet.
+Match the task to one class, then to 1–3 candidate tools in that class. Do not open the diagram yet. Score each candidate 0–3 on task fit (+1 if MEMORY.md says it worked well for this task type); highest score wins.
 
 **Step 2 — Fetch one class only, if needed.**
 If the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. Never load the whole diagram. Never list all 354 cards.
 
 **Step 3 — If no match, say so.**
 If no class matches, say so in one line and ask what kind of tool is needed. Do not guess a tool. Do not invent a tool name, a star count, or a link.
+
+## Fast discovery
+
+Candidates are ranked, not just listed. Step 1 scores each candidate 0–3 on task fit; a tool MEMORY.md says worked well for this task type gets +1. Highest score wins, and the score is written next to each candidate. Matching is bilingual: a Chinese task matches Chinese class names and English tool names and descriptions, and vice versa. Detail is loaded just-in-time: only the winning class is fetched, never the whole diagram.
+
+The idea comes from skill-router (SKRT, https://www.agensi.io/skills/skill-router-1), a free Agensi skill for fast discovery over large SKILL.md libraries. tool-finder takes the ranking, bilingual matching, and just-in-time loading — but stays zero-infrastructure: no binary, no vector index, no hook. The text index is the fast path.
 
 ## Token budget
 
