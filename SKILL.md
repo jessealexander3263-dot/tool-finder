@@ -1,3 +1,8 @@
+---
+name: tool-finder
+description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked."
+---
+
 # Tool Finder
 
 Use this skill when the user asks an AI to do a project and the AI needs to pick a tool, skill, model, or HF asset from Leo's collected diagram. Use it before loading any part of the diagram.
