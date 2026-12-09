@@ -7,6 +7,11 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 - Ranked fast discovery integrated from skill-router (SKRT): candidates scored 0–3 on task fit (+1 from memory), bilingual Chinese/English matching, just-in-time loading of the winning class only.
 - Still zero-infrastructure: no binary, no vector index, no hook. Vector retrieval stays a v2.0 direction.
 
+## v1.0.2 — DSH feedback fix (done, 2026-12-09)
+
+- Multi-stage tasks are routed per stage, not forced into one winner. Scoring happens once, with no re-scoring or winner flipping. Step 2 diagram fetch is Muse-only; other hosts skip it instead of trying another tool. A tie after one pass is declared in one line and the user is asked which sub-action comes first, instead of inventing a winner. Invocation takes precedence over other start-of-turn skills.
+- Feedback came from a DSH test on 2026-12-09: a three-stage Douyin skincare video task tied 2-2-2 on the first stage, the agent looped and flipped scores for minutes, and the diagram fetch was unavailable on DSH.
+
 ## v1.1 — Make memory actually work (first priority)
 
 - `MEMORY.md` is still empty, so the preferred-tools table has no data and the skill cannot get smarter yet.
@@ -43,5 +48,5 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 
 ## Status
 
-- Current version: v1.0.1 (fast discovery added 2026-12-08; published 2026-12-07 as v1.0).
+- Current version: v1.0.2 (DSH feedback fix, 2026-12-09; fast discovery added 2026-12-08; published 2026-12-07 as v1.0).
 - Next up: v1.1 — fill memory from real projects.

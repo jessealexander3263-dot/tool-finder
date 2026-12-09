@@ -1,7 +1,7 @@
 # tool-finder（工具查找器）
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.1-blue.svg)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)](SKILL.md)
 [![GitHub stars](https://img.shields.io/github/stars/jessealexander3263-dot/tool-finder?style=social)](https://github.com/jessealexander3263-dot/tool-finder)
 
 **别再为每次选工具花 3 万多 token 了。**
