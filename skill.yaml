@@ -1,6 +1,6 @@
 name: "tool-finder"
 title: "Tool Finder"
-version: "1.0.2"
-description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked."
+version: "1.0.3"
+description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked. Solves the pain that tools keep piling up in the diagram while nobody can remember which one to call when a real task arrives."
 category: "Work and knowledge"
 include_in_prompt: true

@@ -1,13 +1,21 @@
 ---
 name: tool-finder
-description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked."
+description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked. Solves the pain that tools keep piling up in the diagram (117 and growing) while nobody can remember which one to call when a real task arrives."
 ---
 
 # Tool Finder
 
 Use this skill when the user asks an AI to do a project and the AI needs to pick a tool, skill, model, or HF asset from Leo's collected diagram. Use it before loading any part of the diagram.
 
-The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua-tu`. The diagram has 10 columns. The columns are 平台, Agent, 模型, Skill, 插件, 数据, 工具, 环境, 机器人, and 视频制作. The Skill column holds 77 GitHub cards in 14 classes plus 35 HF items in 7 groups. The Model column holds 12 groups.
+## The pain it solves
+
+Leo's diagram keeps growing — 117 Skill-column items and counting — but when a real task arrives, nobody can remember which tool to call. That is three pains in one:
+
+1. **Too many to remember.** No one memorizes 117 tools. The fix is not to memorize: match the task to a type (only ~14 types), then to 1–3 candidates in that type. The user only has to say what they want to do, never a tool name.
+2. **Reading the whole diagram costs too much.** A full read is about 30,000–50,000 tokens per project. The fix is a compact index (~1,200 tokens) read first, then one class only if needed — about 95% saved.
+3. **No memory of what worked.** The same task gets re-picked from scratch every time, and a tool that failed once gets suggested again. The fix is `MEMORY.md`: a preferred-tools table that wins over the index, a project log after each use, and a twice-failed tool is deprecated for that task type. The tools you actually use become a short "most used" list; the other 100+ stay in the index for when they are needed, not in your head.
+
+The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua-tu`. The diagram has 10 columns. The columns are 平台, Agent, 模型, Skill, 插件, 数据, 工具, 环境, 机器人, and 视频制作. The Skill column holds 79 GitHub cards in 14 classes plus 38 HF items in 7 groups (index updated 2026-12-10). The Model column holds 12 groups.
 
 ## Routing protocol
 
@@ -15,7 +23,7 @@ The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua
 
 - Step 1. Read only the compact index below. Match the current stage to one class, then to 1 to 3 candidate tools in that class. Do not open the diagram yet. Match bilingually: a Chinese task matches Chinese class names and English tool names and descriptions, and an English task matches them the same way. Score each candidate once, 0 to 3 on how well it fits the stage; if MEMORY.md says it worked well for this task type, add 1 point. Take the highest score; write the score next to each candidate. Do not re-score, do not revisit a score after writing it, and do not flip a winner after scoring. Stars are reference only, never the deciding factor.
 
-- Step 2. Only if the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. This is just-in-time loading: fetch detail for the winning class only, never the whole diagram. Use `artifact.inspect` with a question naming that one class only. Never list all 354 cards. This step is Muse-only: on hosts without `artifact.inspect` (DSH, Claude Code, and other hosts), skip it. Do not try to fetch the diagram from the workspace or any other tool instead.
+- Step 2. Only if the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. This is just-in-time loading: fetch detail for the winning class only, never the whole diagram. Use `artifact.inspect` with a question naming that one class only. Never list all cards. This step is Muse-only: on hosts without `artifact.inspect` (DSH, Claude Code, and other hosts), skip it. Do not try to fetch the diagram from the workspace or any other tool instead.
 
 - Step 3. If no class matches, or if the candidates tie after one scoring pass and Step 2 is unavailable on this host, say so in one line and ask the user what is needed next. Do not guess a tool name, a star count, or a link, and do not invent a winner from a tie. For a tie, ask which sub-action comes first in one line, for example research, collect, or scrape.
 
@@ -33,13 +41,13 @@ The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua
 
 ## Compact index
 
-Stars are a 2026-12-07 snapshot from the diagram. Some are author-quoted and unverified, marked with an asterisk.
+Stars are a 2026-12-10 snapshot from the diagram. Some are author-quoted and unverified, marked with an asterisk.
 
 | Class | When to use | Top tools |
 |---|---|---|
-| 一、调研与搜索抓取 | Find material, research a topic, scrape a page | firecrawl 204217 stars, Agent search and scrape infra. deer-flow 85503 stars, long horizon research agent. 虫虫神器 104K stars*, fast data collection skill. |
+| 一、调研与搜索抓取 | Find material, research a topic, scrape a page | yt-dlp 214255 stars, download video/audio/subtitles from 1000+ sites, no DRM. Agent Reach 119090 stars, read-only access to logged-in sites and Chinese platforms via own Chrome cookies. firecrawl 204217 stars, Agent search and scrape infra. deer-flow 85503 stars, long horizon research agent. 虫虫神器 104K stars*, fast data collection skill. |
 | 二、语音转写 | Transcribe audio or video to text | video-use, timestamped transcription plus video editing. video-editing-skill, transcription with word level timestamps. |
-| 三、视频制作 | Make, cut, or break down a video | hyperframes 86000 stars, web to motion video. hypit 32120 stars, Video-as-Code, 100 variants per command. autoclip 11213 stars, long video to short video in one link. |
+| 三、视频制作 | Make, cut, or break down a video | hyperframes 86000 stars, web to motion video. Remotion 78668 stars, write videos as React code, data-driven batch rendering. hypit 32120 stars, Video-as-Code, 100 variants per command. autoclip 11213 stars, long video to short video in one link. |
 | 四、多模态理解 | Read PDFs, docs, images, or audio with a model | anthropics/skills 197273 stars, official document skills for PDF and Office files. multimodal-llm, vision audio and video integration. |
 | 五、编程开发与代码评审 | Write code, review code, or run an engineering workflow | addyosmani/agent-skills 118983 stars, production engineering skills. open-code-review 55416 stars, line level code review. cursor/plugins 17557 stars, Cursor official plugin spec. |
 | 六、设计与视觉 | Design a page, a diagram, or a visual | taste-skill 118514 stars, art direction for agents. impeccable 115021 stars, design skill that removes AI looking design. archify 97801 stars, ideas to interactive architecture diagrams. |
@@ -48,7 +56,7 @@ Stars are a 2026-12-07 snapshot from the diagram. Some are author-quoted and unv
 | 九、安全、合规与评测 | Find bugs, reverse engineer, or pass app review | REA 330000 stars*, binary reverse engineering. Claude-BugHunter 17792 stars, 82 skills for 24 vulnerability types. app-store-compliance 1835 stars, 117 app store rejection patterns. |
 | 十、逻辑与工程方法 | Plan a project, design a workflow, or structure logic | superpowers 324162 stars, engineering discipline library. icm-architect 7296 stars, design any process as an ICM workspace skill. mattpocock/skills, real engineering workflow collection. |
 | 十一、提示词工程与技能合集 | Write prompts or pick from a large skill collection | ai-flavor-remover 1209 stars, Chinese de-AI prompt. De-AI-Prompt-Enhancer 995 stars, Chinese de-AI prompt plus style cloning. awesome-claude-skills, large skill collection. |
-| 十二、Agent 基础设施与效率 | Make agents faster, cheaper, or able to call desktop software | ECC 306000 stars, agent performance optimization system. caveman 121347 stars, token saving minimal replies. CLI-Anything 60551 stars, auto generate CLIs for desktop software. |
+| 十二、Agent 基础设施与效率 | Make agents faster, cheaper, or able to call desktop software | ECC 306000 stars, agent performance optimization system. caveman 121347 stars, token saving minimal replies. hindsight 68345 stars, Agent memory that learns, 21 SKILL.md files, memory product not a pure skill repo. CLI-Anything 60551 stars, auto generate CLIs for desktop software. |
 | 十三、蒸馏 | Distill a person, a colleague, or a model into a skill or dataset | Nuwa 38867 stars, distill a public figure into a SKILL.md. distilly 26697 stars, distill a departed colleague into a skill. distilabel 3461 stars, synthetic data plus AI feedback framework. |
 | 十四、游戏开发 | Make a game | opengame 3548 stars, Super Game Agent, 20 plus coding agents as a game studio. |
 
@@ -58,11 +66,11 @@ HF items are models, datasets, or Spaces. They are not SKILL.md skills. Do not c
 
 | HF group | When to use | Top items |
 |---|---|---|
-| HF 一、蒸馏模型 | Need a distilled model to run or fine tune | DeepSeek-R1-Distill series, official R1 distillation. gpt-oss-120b-Distill-Llama3.1-8B-v2, GPT-oss reasoning distilled into Llama 3.1 8B. |
+| HF 一、蒸馏模型 | Need a distilled model to run or fine tune | DeepSeek-R1-Distill series, official R1 distillation. gpt-oss-120b-Distill-Llama3.1-8B-v2, GPT-oss reasoning distilled into Llama 3.1 8B. rico03/Qwen4-35B reasoning-distilled GGUF, 81,402 downloads, 3 straight days top 3. lordx64/Qwen3.6-35B reasoning-distilled Q8_0 GGUF, spike ended (149→2,204, then flat). |
 | HF 二、蒸馏数据集 | Need reasoning training data | AM-DeepSeek-R1-Distilled-1.4M, 1.4M R1 reasoning records. Bespoke-Stratos-17k, 17k R1 reasoning records. |
 | HF 三、蒸馏工具、教程、Space | Learn or run distillation | TRL GOLD Trainer, cross tokenizer online distillation. Transformers distillation tutorial, ViT teacher to MobileNet student. |
 | HF 四、去味检测模型 | Check whether text looks AI written | tropa-mini-ai-text-detector, 93 percent recall at 0.5 percent false positive. tmr-ai-text-detector, RoBERTa detector, RAID AUROC 99.28 percent. |
-| HF 五、去味改写模型 | Rewrite AI text to sound human | humanizer, 12B Chinese and English de-AI rewriting, local offline. Humanize-Ai, OPT-1.3B LoRA rewriting. |
+| HF 五、去味改写模型 | Rewrite AI text to sound human | humanizer, 12B Chinese and English de-AI rewriting, local offline. Humanize-Ai, OPT-1.3B LoRA rewriting. HiggsQi/essay-humanizer, English essay de-AI model, 3 days of double-digit download growth. |
 | HF 六、去味 Space | Detect or rewrite in a web app | AI_Detector, ModernBERT ensemble detector. AI Text Humanizer and Detector Pro, detection plus rewriting app. |
 | HF 七、其他能力类资产指针 | Speech transcription and other pointers | whisper-large-v3, ASR model, about 5.35M downloads. whisper-large-v3-turbo, faster transcription variant. |
 

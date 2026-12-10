@@ -26,9 +26,11 @@ Works with any agent that reads `SKILL.md` skills: Claude Code, Cursor, Codex CL
 
 ## The problem
 
-Leo's AI model planning diagram (`aimo-xing-gui-hua-tu`) holds **354 cards across 10 columns**: 77 GitHub skills in 14 classes, 35 Hugging Face items in 7 groups, plus models, agents, platforms, plugins, data, tools, environments, robots, and video production.
+Leo's AI model planning diagram (`aimo-xing-gui-hua-tu`) holds **354 cards across 10 columns**: 79 GitHub skills in 14 classes, 38 Hugging Face items in 7 groups, plus models, agents, platforms, plugins, data, tools, environments, robots, and video production.
 
 Reading the whole diagram every time an AI does a project costs roughly **30,000–50,000 tokens per read**. Most of those cards are irrelevant to the task at hand. That is expensive, slow, and it crowds out the actual work in the context window.
+
+There is a second, quieter pain: the tools keep piling up, but when a real task arrives, nobody can remember which one to call. The library grows; recall does not. And without memory, the same task gets re-picked from scratch every time, and a tool that failed once gets suggested again.
 
 `tool-finder` fixes that with a two-layer design:
 
@@ -153,7 +155,7 @@ The memory starts nearly empty (only the skill's creation is logged). It gets us
 
 ## Source of truth
 
-The diagram artifact `aimo-xing-gui-hua-tu` is the source of truth. Star counts in the index are a **2026-12-07 snapshot** from the diagram. Some are author-quoted and unverified (marked with `*` in `SKILL.md`). If a number matters for a decision, verify it against the diagram or the repo before acting.
+The diagram artifact `aimo-xing-gui-hua-tu` is the source of truth. Star counts in the index are a **2026-12-10 snapshot** from the diagram. Some are author-quoted and unverified (marked with `*` in `SKILL.md`). If a number matters for a decision, verify it against the diagram or the repo before acting.
 
 ## License
 
