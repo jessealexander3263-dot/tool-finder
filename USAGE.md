@@ -6,7 +6,7 @@ This guide explains, step by step, how to use `tool-finder` in a real project, h
 
 ## 1. Who this is for
 
-You have a large, personally collected library of tools — in Leo's case, the AI model planning diagram with 354 cards — and you ask an AI to do projects with it. You want the AI to pick the right tool every time, without paying 30,000–50,000 tokens just to *look at the list*.
+You have a large, personally collected library of tools — in Leo's case, the AI model planning diagram with 356 cards — and you ask an AI to do projects with it. You want the AI to pick the right tool every time, without paying 30,000–50,000 tokens just to *look at the list*.
 
 If your library is small (under ~30 tools), you do not need this skill. Just paste the list. This skill pays off when the list is too big to read every time.
 
@@ -80,7 +80,7 @@ Fetch more detail **only** when:
 - The index does not settle the choice (e.g. two candidates look equally good, or the top tools do not cover a specific requirement), or
 - You need a fact the index does not have (e.g. an exact install command, a price, a licence, a link).
 
-When you do fetch, fetch **one class only** from the diagram artifact `aimo-xing-gui-hua-tu` — for example, "only class 十、逻辑与工程方法". Never ask for the whole diagram. Never ask for "all cards". Never list all 354 cards in the answer.
+When you do fetch, fetch **one class only** from the diagram artifact `aimo-xing-gui-hua-tu` — for example, "only class 十、逻辑与工程方法". Never ask for the whole diagram. Never ask for "all cards". Never list all 356 cards in the answer.
 
 After the fetch, pick the winner and write it down in the same format as Step 1, plus one line saying what the fetch added ("Checked class X: tool A supports Y, tool B does not").
 
@@ -194,7 +194,7 @@ Task: "Find a tool that turns a Figma file into a WeChat Mini Program."
 
 | What you read | Approx. tokens |
 |---|---|
-| Full diagram (354 cards, 10 columns) | 30,000–50,000 |
+| Full diagram (356 cards, 10 columns) | 30,000–50,000 |
 | Compact index in SKILL.md | ~1,170 |
 | One class detail (on demand) | ~300–2,000 |
 | MEMORY.md preferred table | <200 |

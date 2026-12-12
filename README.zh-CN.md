@@ -1,7 +1,7 @@
 # tool-finder（工具查找器）
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-1.0.4-blue.svg)](SKILL.md)
 [![GitHub stars](https://img.shields.io/github/stars/jessealexander3263-dot/tool-finder?style=social)](https://github.com/jessealexander3263-dot/tool-finder)
 
 **别再为每次选工具花 3 万多 token 了。**
@@ -26,7 +26,7 @@ tool-finder 用一张约 1,170 token 的精简索引，从一个庞大的工具�
 
 ## 解决什么问题
 
-Leo 的 AI 模型规划图（`aimo-xing-gui-hua-tu`）有 **10 列、354 张卡**：GitHub Skill 79 张、14 类，Hugging Face 38 项、7 组，再加上模型、Agent、平台、插件、数据、工具、环境、机器人、视频制作。
+Leo 的 AI 模型规划图（`aimo-xing-gui-hua-tu`）有 **10 列、356 张卡**：GitHub Skill 80 张、14 类，Hugging Face 38 项、7 组，再加上模型、Agent、平台、插件、数据、工具、环境、机器人、视频制作。
 
 AI 做项目时，每次把整张图都读一遍，大概要花 **3–5 万 token**，其中大部分卡跟当前任务根本没关系。又贵、又慢，还挤占了真正干活的上下文。
 
@@ -87,7 +87,7 @@ git clone https://github.com/jessealexander3263-dot/tool-finder.git
 把任务对上一个类，再对上这个类里的 1–3 个候选工具。先别打开图。给每个候选按任务贴合度打 0–3 分（MEMORY.md 里说它对这类任务好用再 +1 分），分数最高的获胜。
 
 **第二步——只查一个类，不够再查。**
-索引定不下来，才去图 `aimo-xing-gui-hua-tu` 里查那一个类的详情。绝不整图加载，绝不列出全部 354 张卡。
+索引定不下来，才去图 `aimo-xing-gui-hua-tu` 里查那一个类的详情。绝不整图加载，绝不列出全部 356 张卡。
 
 **第三步——没有匹配就直说。**
 没有类能对上，就一句话说明，并问用户需要哪种工具。不要猜工具，不要编工具名、星数或链接。

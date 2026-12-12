@@ -12,6 +12,17 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 - Multi-stage tasks are routed per stage, not forced into one winner. Scoring happens once, with no re-scoring or winner flipping. Step 2 diagram fetch is Muse-only; other hosts skip it instead of trying another tool. A tie after one pass is declared in one line and the user is asked which sub-action comes first, instead of inventing a winner. Invocation takes precedence over other start-of-turn skills.
 - Feedback came from a DSH test on 2026-12-09: a three-stage Douyin skincare video task tied 2-2-2 on the first stage, the agent looped and flipped scores for minutes, and the diagram fetch was unavailable on DSH.
 
+## v1.0.3 — Index refresh to 117 items (done, 2026-12-10)
+
+- Index updated to the current diagram: GitHub 77→79, HF 35→38, total 117. New items indexed: yt-dlp, Agent Reach, Remotion, hindsight, HiggsQi/essay-humanizer, rico03 and lordx64 GGUFs.
+- The three pain points written into the skill description: tool accumulation, full-diagram token cost, no memory.
+- Pushed to GitHub; not yet submitted to Agensi, so the live listing stayed at v1.0.2.
+
+## v1.0.4 — Index refresh to 118 items (prepared, 2026-12-12, not yet pushed)
+
+- Diagram grew to 118 after Leo approved recording vpngate-home (Skill 一、调研与搜索抓取, 134 stars, with the commenters' OpenVPN security warning) and Antigravity (platform Harness layer). GitHub 79→80, whole diagram 354→356 cards.
+- Only the index and counts changed; routing protocol unchanged. Awaiting Leo's go-ahead to push to GitHub and submit to Agensi, so the live listing catches up from v1.0.2 in one step.
+
 ## v1.1 — Make memory actually work (first priority)
 
 - `MEMORY.md` is still empty, so the preferred-tools table has no data and the skill cannot get smarter yet.
@@ -48,5 +59,5 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 
 ## Status
 
-- Current version: v1.0.2 (DSH feedback fix, 2026-12-09; fast discovery added 2026-12-08; published 2026-12-07 as v1.0).
+- Current version: v1.0.4 (index refresh to 118 items, prepared 2026-12-12, awaiting push + Agensi submission; v1.0.3 index refresh to 117 items pushed to GitHub 2026-12-10).
 - Next up: v1.1 — fill memory from real projects.

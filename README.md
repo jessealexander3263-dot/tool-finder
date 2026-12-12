@@ -1,7 +1,7 @@
 # tool-finder
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-1.0.2-blue.svg)](SKILL.md)
+[![Version](https://img.shields.io/badge/version-1.0.4-blue.svg)](SKILL.md)
 [![GitHub stars](https://img.shields.io/github/stars/jessealexander3263-dot/tool-finder?style=social)](https://github.com/jessealexander3263-dot/tool-finder)
 
 **Stop paying 30,000+ tokens every time your AI picks a tool.**
@@ -26,7 +26,7 @@ Works with any agent that reads `SKILL.md` skills: Claude Code, Cursor, Codex CL
 
 ## The problem
 
-Leo's AI model planning diagram (`aimo-xing-gui-hua-tu`) holds **354 cards across 10 columns**: 79 GitHub skills in 14 classes, 38 Hugging Face items in 7 groups, plus models, agents, platforms, plugins, data, tools, environments, robots, and video production.
+Leo's AI model planning diagram (`aimo-xing-gui-hua-tu`) holds **356 cards across 10 columns**: 80 GitHub skills in 14 classes, 38 Hugging Face items in 7 groups, plus models, agents, platforms, plugins, data, tools, environments, robots, and video production.
 
 Reading the whole diagram every time an AI does a project costs roughly **30,000–50,000 tokens per read**. Most of those cards are irrelevant to the task at hand. That is expensive, slow, and it crowds out the actual work in the context window.
 
@@ -87,7 +87,7 @@ Next time a similar task comes up, the skill checks `MEMORY.md` *before* the ind
 Match the task to one class, then to 1–3 candidate tools in that class. Do not open the diagram yet. Score each candidate 0–3 on task fit (+1 if MEMORY.md says it worked well for this task type); highest score wins.
 
 **Step 2 — Fetch one class only, if needed.**
-If the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. Never load the whole diagram. Never list all 354 cards.
+If the index does not settle the choice, fetch details for that one class from the diagram artifact `aimo-xing-gui-hua-tu`. Never load the whole diagram. Never list all 356 cards.
 
 **Step 3 — If no match, say so.**
 If no class matches, say so in one line and ask what kind of tool is needed. Do not guess a tool. Do not invent a tool name, a star count, or a link.

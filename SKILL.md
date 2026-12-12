@@ -1,6 +1,6 @@
 ---
 name: tool-finder
-description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked. Solves the pain that tools keep piling up in the diagram (117 and growing) while nobody can remember which one to call when a real task arrives."
+description: "Pick the right tool, skill, model, or HF asset from Leo's collected diagram with the least tokens, with ranked fast discovery, and remember what worked. Solves the pain that tools keep piling up in the diagram (118 and growing) while nobody can remember which one to call when a real task arrives."
 ---
 
 # Tool Finder
@@ -9,13 +9,13 @@ Use this skill when the user asks an AI to do a project and the AI needs to pick
 
 ## The pain it solves
 
-Leo's diagram keeps growing — 117 Skill-column items and counting — but when a real task arrives, nobody can remember which tool to call. That is three pains in one:
+Leo's diagram keeps growing — 118 Skill-column items and counting — but when a real task arrives, nobody can remember which tool to call. That is three pains in one:
 
-1. **Too many to remember.** No one memorizes 117 tools. The fix is not to memorize: match the task to a type (only ~14 types), then to 1–3 candidates in that type. The user only has to say what they want to do, never a tool name.
+1. **Too many to remember.** No one memorizes 118 tools. The fix is not to memorize: match the task to a type (only ~14 types), then to 1–3 candidates in that type. The user only has to say what they want to do, never a tool name.
 2. **Reading the whole diagram costs too much.** A full read is about 30,000–50,000 tokens per project. The fix is a compact index (~1,200 tokens) read first, then one class only if needed — about 95% saved.
 3. **No memory of what worked.** The same task gets re-picked from scratch every time, and a tool that failed once gets suggested again. The fix is `MEMORY.md`: a preferred-tools table that wins over the index, a project log after each use, and a twice-failed tool is deprecated for that task type. The tools you actually use become a short "most used" list; the other 100+ stay in the index for when they are needed, not in your head.
 
-The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua-tu`. The diagram has 10 columns. The columns are 平台, Agent, 模型, Skill, 插件, 数据, 工具, 环境, 机器人, and 视频制作. The Skill column holds 79 GitHub cards in 14 classes plus 38 HF items in 7 groups (index updated 2026-12-10). The Model column holds 12 groups.
+The source of truth is the AI model planning diagram artifact `aimo-xing-gui-hua-tu`. The diagram has 10 columns. The columns are 平台, Agent, 模型, Skill, 插件, 数据, 工具, 环境, 机器人, and 视频制作. The Skill column holds 80 GitHub cards in 14 classes plus 38 HF items in 7 groups (index updated 2026-12-12). The Model column holds 12 groups.
 
 ## Routing protocol
 
@@ -45,7 +45,7 @@ Stars are a 2026-12-10 snapshot from the diagram. Some are author-quoted and unv
 
 | Class | When to use | Top tools |
 |---|---|---|
-| 一、调研与搜索抓取 | Find material, research a topic, scrape a page | yt-dlp 214255 stars, download video/audio/subtitles from 1000+ sites, no DRM. Agent Reach 119090 stars, read-only access to logged-in sites and Chinese platforms via own Chrome cookies. firecrawl 204217 stars, Agent search and scrape infra. deer-flow 85503 stars, long horizon research agent. 虫虫神器 104K stars*, fast data collection skill. |
+| 一、调研与搜索抓取 | Find material, research a topic, scrape a page | yt-dlp 214255 stars, download video/audio/subtitles from 1000+ sites, no DRM. Agent Reach 119090 stars, read-only access to logged-in sites and Chinese platforms via own Chrome cookies. firecrawl 204217 stars, Agent search and scrape infra. vpngate-home 134 stars, VPN Gate home-broadband node pool, filter dangerous OpenVPN directives and force --script-security 0 first. deer-flow 85503 stars, long horizon research agent. 虫虫神器 104K stars*, fast data collection skill. |
 | 二、语音转写 | Transcribe audio or video to text | video-use, timestamped transcription plus video editing. video-editing-skill, transcription with word level timestamps. |
 | 三、视频制作 | Make, cut, or break down a video | hyperframes 86000 stars, web to motion video. Remotion 78668 stars, write videos as React code, data-driven batch rendering. hypit 32120 stars, Video-as-Code, 100 variants per command. autoclip 11213 stars, long video to short video in one link. |
 | 四、多模态理解 | Read PDFs, docs, images, or audio with a model | anthropics/skills 197273 stars, official document skills for PDF and Office files. multimodal-llm, vision audio and video integration. |
