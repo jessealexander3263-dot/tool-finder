@@ -18,10 +18,15 @@
 - 三个痛点写进 skill 说明：工具越攒越多、全图 token 太贵、没有记忆。
 - 已推到 GitHub；还没提交到 Agensi，线上仍是 v1.0.2。
 
-## v1.0.4 —— 索引刷新到 118 项（已备好，2026-12-12，未推）
+## v1.0.4 —— 索引刷新到 118 项（已完成，2026-12-12）
 
 - Leo 批准收录 vpngate-home（Skill 一、调研与搜索抓取，134 星，带评论区 OpenVPN 安全警告）和 Antigravity（平台 Harness 层）后，图到 118 项。GitHub 79→80，全图 354→356 张卡。
-- 只改了索引和数字，路由协议没动。等 Leo 点头就推 GitHub 并提交 Agensi，线上一次从 v1.0.2 追到 v1.0.4。
+- 只改了索引和数字，路由协议没动。2026-12-12 已推 GitHub 并提交 Agensi，当天审核通过上线。
+
+## v1.0.5 —— 索引刷新到 132 项（已完成，2026-12-22）
+
+- 索引同步到最新图：GitHub 80→90，HF 38→42，总计 132。新进索引行：muse-skill-manager、cf-borrowed-exit、openai/plugins、langcore-live2d-studio、HiggsQi/novel-humanizer、MOSS-Base-Distill-4step-LoRA、cinetic、gemini-skills、blender-anything。另有 6 项已收录只计入总数、不进索引行。
+- 只改了索引和数字，路由协议没动。
 
 ## v1.1 —— 先让记忆真的跑起来（最优先）
 
@@ -59,5 +64,5 @@
 
 ## 当前状态
 
-- 当前版本：v1.0.4（索引刷新到 118 项，2026-12-12 已备好，等推 GitHub 和提交 Agensi；v1.0.3 索引刷新到 117 项已于 2026-12-10 推到 GitHub）。
+- 当前版本：v1.0.5（索引刷新到 132 项，2026-12-22；v1.0.4 索引刷新到 118 项已于 2026-12-12 在 Agensi 上线）。
 - 下一步：v1.1——用真实项目把记忆填满。

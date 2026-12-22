@@ -18,10 +18,15 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 - The three pain points written into the skill description: tool accumulation, full-diagram token cost, no memory.
 - Pushed to GitHub; not yet submitted to Agensi, so the live listing stayed at v1.0.2.
 
-## v1.0.4 — Index refresh to 118 items (prepared, 2026-12-12, not yet pushed)
+## v1.0.4 — Index refresh to 118 items (done, 2026-12-12)
 
 - Diagram grew to 118 after Leo approved recording vpngate-home (Skill 一、调研与搜索抓取, 134 stars, with the commenters' OpenVPN security warning) and Antigravity (platform Harness layer). GitHub 79→80, whole diagram 354→356 cards.
-- Only the index and counts changed; routing protocol unchanged. Awaiting Leo's go-ahead to push to GitHub and submit to Agensi, so the live listing catches up from v1.0.2 in one step.
+- Only the index and counts changed; routing protocol unchanged. Pushed to GitHub and submitted to Agensi on 2026-12-12; approved and live the same day.
+
+## v1.0.5 — Index refresh to 132 items (done, 2026-12-22)
+
+- Index updated to the current diagram: GitHub 80→90, HF 38→42, total 132. New items indexed: muse-skill-manager, cf-borrowed-exit, openai/plugins, langcore-live2d-studio, HiggsQi/novel-humanizer, MOSS-Base-Distill-4step-LoRA, cinetic, gemini-skills, blender-anything. Six more collected items count toward the total without index rows.
+- Only the index and counts changed; routing protocol unchanged.
 
 ## v1.1 — Make memory actually work (first priority)
 
@@ -59,5 +64,5 @@ Where this skill goes next. Order: fix the pain first, then save more tokens, th
 
 ## Status
 
-- Current version: v1.0.4 (index refresh to 118 items, prepared 2026-12-12, awaiting push + Agensi submission; v1.0.3 index refresh to 117 items pushed to GitHub 2026-12-10).
+- Current version: v1.0.5 (index refresh to 132 items, 2026-12-22; v1.0.4 index refresh to 118 items went live on Agensi 2026-12-12).
 - Next up: v1.1 — fill memory from real projects.
